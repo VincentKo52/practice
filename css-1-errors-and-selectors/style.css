@@ -15,10 +15,11 @@ p {
     text-align: left;
 }
 
-#contact {
+#contact, .contact {
     text-align: left;
     font-size: 35px;
     color: brown;
+    margin: 5px;
 }
 
 .gold {
@@ -32,7 +33,7 @@ p {
     border: 2px solid red;
 }
 
-[type="email"] {
+[type="text"] {
     background-color: yellow;
     border: 2px dashed blue;
 }
