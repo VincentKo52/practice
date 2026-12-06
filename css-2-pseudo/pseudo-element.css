@@ -1,0 +1,21 @@
+p:first-of-type::first-letter {
+    font-size: 60px;
+    color: red;
+}
+
+P::first-line {
+    color: blue;
+}
+
+.price::before {
+    content: "$";
+}
+
+.price::after {
+    content:" per month";
+    color: gray;
+}
+
+li::marker {color: red;}
+input::placeholder {color: blue;}
+p::selection {background-color: yellow;}

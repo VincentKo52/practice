@@ -1,0 +1,19 @@
+p:last-child {color: red;}
+
+/* The first child is a h2 not p so no change at all */
+p:first-child {color: gold;}
+
+/* Fried rice -> gold */
+p:first-of-type {color: gold;}
+
+p:nth-child(3) {color: magenta;}
+
+/* All even child -> cyan: Fried rice, Iced tea */
+p:nth-child(2n) {color: cyan;}
+
+p:not(:last-child) {background-color: lightgoldenrodyellow;}
+
+input:checked {accent-color: green;}
+input:disabled {background-color: darkgray;}
+label:has(input:checked) {color: green; font-weight: bold;}
+input:not(:checked) {border: 2px solid blue;}
