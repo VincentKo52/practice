@@ -1,0 +1,42 @@
+a {
+    font-size: 30px;
+}
+
+p {
+    color: red;
+    font-size: 40px;
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+}
+
+#title {
+    color:blue;
+    font-family: 'Times New Roman';
+    text-align: left;
+}
+
+#contact {
+    text-align: left;
+    font-size: 35px;
+    color: brown;
+}
+
+.gold {
+   color: gold; 
+   font-size: 64px; 
+   text-align: center;
+   border: unset;
+}
+
+* {
+    border: 2px solid red;
+}
+
+[type="email"] {
+    background-color: yellow;
+    border: 2px dashed blue;
+}
+
+input:hover {
+    background-color: green;
+}
