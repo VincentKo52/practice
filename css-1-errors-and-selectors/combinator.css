@@ -1,4 +1,32 @@
-.box p {
+/* Descendant combinator */
+/* .box p {
+    color: green;
+} */
+
+/* Child combinator */
+div > p {
     color: red;
+}
+
+/* Next-sibling combinator */
+h2 + p {
+    color: gold;
+}
+
+/* Subsequent-sibling combinator */
+/* h2 ~ p {
+    color: blue;
+} */
+
+.promo {
+    color: magenta;
+}
+
+#title, [type="email"] {
+    color: aqua;
+}
+
+h2 ~ .promo {
+    color: orange;
 }
 
