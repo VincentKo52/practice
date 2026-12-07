@@ -1,0 +1,48 @@
+.menu {
+    color: green;
+    font-family: 'arial';
+    border: 3px solid red;
+    background-color: yellow;
+    font-weight: bold;
+}
+
+body {
+    color: purple;
+    font-family: "courier new";
+}
+
+/* to inherit color from body */
+a {
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+}
+
+/* initial = set to CSS W3C standard */
+h1 {
+    font-size: initial;
+    font-weight: initial;
+    font-family: initial;
+}
+
+.note {
+    color: chartreuse;
+    border: 5px dashed violet;
+}
+
+/* unset = to remove declaration back to inherit or initial */
+.menu .note {
+    color: unset;
+    border: unset;
+}
+
+/* revert = set to CSS browser's default */
+h1 {
+    font-size: revert;
+    font-weight: revert;
+}
+
+.menu {background-color: limegreen;}
+.note {background-color: unset;}
