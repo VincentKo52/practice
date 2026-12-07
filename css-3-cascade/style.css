@@ -1,0 +1,46 @@
+#nav .item a {
+    color: red;
+    background-color: yellow;
+}
+
+#menu .list li a {
+    color: violet;
+}
+
+.additional li {
+    color: red;
+    font-size: 32px;
+}
+
+.additional li {
+    color: green;
+}
+
+/* #buy has higher specificity (1,0,0) */
+#buy {color: green;}
+.btn.big.red {color: orange;}
+
+/* Higher specifity wins out */
+.home a {color: blue;}
+ul li a {color: tomato;}
+li a {color: brown;}
+
+/* the later rule wins */
+.btn {color: green;}
+.big {color: orange;}
+
+/* inline style beats normal selector even class selector*/
+#title {
+    color: red;
+}
+
+/* But !important beats any rule */
+#title {
+    color: yellow !important;
+}
+
+#title {
+    color: red;
+    font-weight: normal;
+    font-size: initial;
+}
