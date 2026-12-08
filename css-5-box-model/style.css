@@ -1,0 +1,23 @@
+.dish {
+    width: 160px;
+    height: 60px;
+    background-color: yellow;
+    padding: 20px 40px;
+    border-width: 10px;
+    border-style: dashed;
+    border-color: red;
+    border: 5px double purple;
+    margin: 20px 40px;
+}
+
+span {
+    width: 20px;
+    height: 80px;
+    background-color: coral;
+    margin: 20px;
+    padding: 12px;
+}
+
+p {
+    margin: 40px;
+}
